@@ -13,7 +13,6 @@ Source1:	https://github.com/vigna/fastutil/archive/refs/tags/8.5.2.tar.gz#/fastu
 BuildArch:	noarch
 BuildRequires:	java-current-devel
 BuildRequires:	make
-BuildRequires:	clang
 BuildRequires:	ant
 BuildRequires:	sysjar
 
